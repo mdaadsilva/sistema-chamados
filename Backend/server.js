@@ -38,4 +38,6 @@ app.get('/api', (req, res) => {
   res.json({ message: "Olá! A API (agora com Postgres) está funcionando! 🎉" });
 });
 
+app.use('/api/auth', require('./routes/auth'));
+
 startServer();
